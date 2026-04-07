@@ -5,7 +5,7 @@ set -e
 if [ ! -f "/usr/local/bin/mtproxymax" ]; then
     echo "Installing mtproxymax..."
     # Используем официальный установщик mtproxymax
-    curl -sL https://raw.githubusercontent.com/max-m-p/mtproxymax/main/install.sh | bash -s -- --non-interactive
+    curl -sL https://raw.githubusercontent.com/max-m-p/mtproxymax/master/install.sh | bash -s -- --non-interactive
 fi
 
 # Запуск mtproxymax в фоновом режиме
